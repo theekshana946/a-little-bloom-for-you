@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f9edf0" />
+    <title>A little bloom for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="gift" aria-labelledby="message-title">
+      <div class="wash wash-one"></div>
+      <div class="wash wash-two"></div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="sparkles" aria-hidden="true"></div>
+
+      <section class="content">
+        <p class="eyebrow">A quiet little reminder</p>
+        <h1 id="message-title">You deserve a softer<br />moment.</h1>
+        <p class="note">Take a breath. Let today be gentle with you.</p>
+
+        <div class="bouquet-frame" aria-label="A blooming bouquet of roses, peonies, and wildflowers">
+          <svg class="bouquet" viewBox="0 0 620 660" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+                <stop stop-color="#fffdf8" /><stop offset=".48" stop-color="#f7e6e4" /><stop offset="1" stop-color="#e9bdc5" />
+              </linearGradient>
+              <linearGradient id="paperEdge" x1="0" x2="1">
+                <stop stop-color="#f7d0d1" /><stop offset=".45" stop-color="#fffaf2" /><stop offset="1" stop-color="#eecbd0" />
+              </linearGradient>
+              <linearGradient id="stem" x1="0" x2="1"><stop stop-color="#254f3f" /><stop offset=".5" stop-color="#527f5b" /><stop offset="1" stop-color="#1f493b" /></linearGradient>
+              <radialGradient id="roseOuter"><stop stop-color="#f7bac8" /><stop offset=".62" stop-color="#d65f7d" /><stop offset="1" stop-color="#9f294f" /></radialGradient>
+              <radialGradient id="roseBlush"><stop stop-color="#ffe5db" /><stop offset=".5" stop-color="#f59aaf" /><stop offset="1" stop-color="#be4166" /></radialGradient>
+              <radialGradient id="peony"><stop stop-color="#fff2e2" /><stop offset=".48" stop-color="#f3a7b7" /><stop offset="1" stop-color="#bf5573" /></radialGradient>
+              <radialGradient id="cream"><stop stop-color="#fffbed" /><stop offset=".55" stop-color="#f7d39a" /><stop offset="1" stop-color="#d89768" /></radialGradient>
+              <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13" /></filter>
+              <filter id="flowerShadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#7b3950" flood-opacity=".22" /></filter>
+            </defs>
+
+            <ellipse class="ground-shadow" cx="310" cy="603" rx="180" ry="24" fill="#a86b84" opacity=".19" filter="url(#softShadow)" />
+            <g class="stems">
+              <path d="M309 489 C302 365 248 228 185 129" /><path d="M323 493 C342 349 404 211 465 114" />
+              <path d="M293 500 C265 372 196 298 107 213" /><path d="M345 502 C360 355 460 300 532 202" />
+              <path d="M300 502 C303 391 313 271 321 160" /><path d="M334 505 C317 377 251 307 209 228" />
+              <path d="M354 506 C392 367 404 270 396 174" /><path d="M276 503 C225 410 165 374 94 326" />
+            </g>
+            <g class="leaves">
+              <path d="M257 358 C205 312 156 329 142 380 C188 397 231 389 257 358" /><path d="M366 350 C409 301 459 314 477 353 C435 385 396 379 366 350" />
+              <path d="M278 282 C231 247 198 251 175 283 C209 315 244 315 278 282" /><path d="M385 267 C422 221 462 225 489 253 C458 291 422 296 385 267" />
+              <path d="M253 430 C207 396 170 412 157 452 C194 473 226 462 253 430" /><path d="M372 425 C410 385 449 397 466 431 C429 461 399 458 372 425" />
+              <path d="M226 318 C187 298 160 307 143 336 C178 358 202 351 226 318" /><path d="M410 318 C443 289 472 299 491 326 C463 355 437 352 410 318" />
+            </g>
+
+            <g class="flowers" filter="url(#flowerShadow)">
+              <g class="flower rose rose-left" transform="translate(177 164) rotate(-12)">
+                <g fill="url(#roseOuter)"><path d="M0 17 C-44 -7 -43 -48 -9 -42 C-27 -79 20 -92 26 -52 C51 -75 78 -46 52 -17 C89 -8 74 34 38 30 C44 70 -2 74 -10 38 C-38 59 -64 25 -32 11Z" /><path d="M0 9 C-28 -16 -12 -50 12 -32 C6 -61 40 -62 42 -30 C65 -44 84 -11 53 8 C76 30 50 57 28 35 C10 60 -23 44 -8 20Z" fill="#ef8ca4" /></g>
+                <path d="M7 12 C-14 -3 -1 -26 15 -14 C11 -37 38 -36 36 -13 C59 -20 65 7 42 13 C55 35 27 49 17 27 C-1 43 -19 25 1 14Z" fill="#b73e64" /><circle cx="22" cy="11" r="10" fill="#763149" />
+              </g>
+              <g class="flower peony-center" transform="translate(310 137)">
+                <g fill="url(#peony)"><path d="M0 13 C-46 -5 -47 -55 -11 -50 C-38 -88 12 -105 27 -61 C48 -100 91 -70 60 -38 C102 -39 105 9 64 17 C93 46 64 82 32 55 C24 99 -28 91 -26 48 C-61 72 -84 29 -43 13Z" /><path d="M7 13 C-30 -8 -18 -48 11 -37 C-1 -76 42 -80 47 -38 C78 -58 99 -16 61 8 C92 35 66 65 36 40 C25 76 -13 66 -9 31Z" fill="#f5b2c1" /></g>
+                <path d="M9 13 C-15 -2 -5 -28 16 -20 C11 -46 43 -48 46 -20 C70 -31 82 -1 56 13 C73 36 45 53 29 31 C12 51 -10 33 5 18Z" fill="#d0607b" /><circle cx="29" cy="13" r="13" fill="#92506a" /><circle cx="29" cy="13" r="6" fill="#f5c574" />
+              </g>
+              <g class="flower rose-right" transform="translate(448 151) rotate(14)">
+                <g fill="url(#roseBlush)"><path d="M0 15 C-47 -5 -47 -51 -11 -48 C-37 -84 5 -103 27 -59 C48 -97 91 -70 63 -35 C103 -31 100 14 60 19 C83 57 43 80 20 48 C3 85 -37 65 -24 29 C-60 45 -78 16 -39 5Z" /><path d="M4 13 C-27 -7 -13 -44 12 -34 C4 -66 42 -72 46 -34 C75 -54 91 -14 60 8 C87 35 58 62 33 37 C20 67 -14 55 -7 25Z" fill="#f5b2af" /></g>
+                <path d="M8 13 C-14 -4 -2 -27 17 -18 C13 -42 44 -41 43 -17 C67 -24 74 4 52 13 C65 36 37 48 26 28 C7 44 -9 29 4 17Z" fill="#c84d6d" /><circle cx="27" cy="12" r="11" fill="#854458" />
+              </g>
+              <g class="flower cream-flower" transform="translate(102 250) rotate(-18)"><path d="M0 0 C-27 -35 6 -62 20 -27 C29 -65 70 -50 53 -19 C92 -30 101 11 62 19 C89 49 58 77 31 47 C24 85 -20 78 -17 38 C-51 59 -77 30 -42 9Z" fill="url(#cream)" /><circle cx="22" cy="12" r="12" fill="#a55d43" /></g>
+              <g class="flower peach-flower" transform="translate(529 246) rotate(18)"><path d="M0 0 C-27 -35 6 -62 20 -27 C29 -65 70 -50 53 -19 C92 -30 101 11 62 19 C89 49 58 77 31 47 C24 85 -20 78 -17 38 C-51 59 -77 30 -42 9Z" fill="url(#cream)" /><circle cx="22" cy="12" r="12" fill="#9e5f43" /></g>
+              <g class="flower small-rose" transform="translate(215 266) scale(.76)"><path d="M0 15 C-47 -5 -47 -51 -11 -48 C-37 -84 5 -103 27 -59 C48 -97 91 -70 63 -35 C103 -31 100 14 60 19 C83 57 43 80 20 48 C3 85 -37 65 -24 29 C-60 45 -78 16 -39 5Z" fill="url(#roseOuter)" /><path d="M7 13 C-16 -4 -4 -31 16 -18 C12 -44 46 -43 45 -17 C69 -26 77 2 54 14 C66 39 38 50 26 28 C5 47 -14 28 4 17Z" fill="#b43860" /><circle cx="27" cy="12" r="10" fill="#7d354b" /></g>
+              <g class="flower small-rose" transform="translate(397 250) scale(.70)"><path d="M0 15 C-47 -5 -47 -51 -11 -48 C-37 -84 5 -103 27 -59 C48 -97 91 -70 63 -35 C103 -31 100 14 60 19 C83 57 43 80 20 48 C3 85 -37 65 -24 29 C-60 45 -78 16 -39 5Z" fill="url(#roseBlush)" /><path d="M7 13 C-16 -4 -4 -31 16 -18 C12 -44 46 -43 45 -17 C69 -26 77 2 54 14 C66 39 38 50 26 28 C5 47 -14 28 4 17Z" fill="#c74d71" /><circle cx="27" cy="12" r="10" fill="#814055" /></g>
+            </g>
+
+            <g class="wrap">
+              <path d="M105 421 C193 450 415 450 516 421 L389 590 C359 634 264 634 230 590Z" fill="url(#paper)" />
+              <path d="M103 421 C215 456 410 454 518 421 C462 496 163 498 103 421Z" fill="url(#paperEdge)" />
+              <path d="M112 429 C207 464 413 465 509 429" fill="none" stroke="#e8b9c0" stroke-width="4" opacity=".65" />
+              <path d="M233 582 C276 602 342 603 388 582" fill="none" stroke="#d792a1" stroke-width="3" opacity=".42" />
+              <g class="ribbon" transform="translate(310 564)"><path d="M0 9 C-38 -30 -85 -23 -94 8 C-77 39 -30 39 -1 20Z" fill="#af3f65" /><path d="M3 11 C42 -31 89 -21 95 11 C76 41 28 36 0 20Z" fill="#a7345b" /><path d="M0 13 C-17 34 -33 50 -60 55 C-48 35 -38 20 -27 6Z" fill="#7f2547" /><path d="M2 13 C20 34 34 50 60 55 C49 35 38 20 27 6Z" fill="#7f2547" /><circle cx="1" cy="12" r="17" fill="#cf6681" /></g>
+            </g>
+          </svg>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
